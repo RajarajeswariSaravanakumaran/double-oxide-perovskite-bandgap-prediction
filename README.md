@@ -1,65 +1,70 @@
-# perovskite-material-property-prediction
+# Double Oxide Perovskite Bandgap Prediction
 
-![Python](https://img.shields.io/badge/Python-3.10-blue)
-![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
+## Overview
 
-Comparative analysis of regression models for double perovskite property prediction using LazyPredict and classification into conductors, semiconductors & insulators.
+This project explores the application of machine learning techniques to predict the bandgap properties of double oxide perovskite materials.
 
-# Double Perovskite Material Property Prediction
+Bandgap is an important material property that influences the electronic and optical behaviour of a material. Predicting it through computational methods can support the preliminary screening and analysis of materials for potential applications.
 
-**Project Overview** : 
-This project performs a comprehensive comparative analysis of 30 regression models using LazyPredict to predict material properties of double perovskite compounds.
+The project uses a Jupyter Notebook to perform data analysis, develop predictive models, and examine the relationship between material features and bandgap values.
 
-It also includes classification of the compounds into:
-- **Conductors**
-- **Semiconductors**
-- **Insulators**
+## Project Objectives
 
-## Objectives
-- Evaluate performance of multiple regression models
-- Identify the best performing model
-- Analyze structural features of double perovskites
-- Categorize compounds based on predicted properties
+- Explore and analyse double oxide perovskite material data.
+- Investigate relationships between material properties and bandgap values.
+- Apply machine learning regression techniques for bandgap prediction.
+- Compare predictive model performance.
+- Examine the potential of data-driven approaches in materials science.
 
+## Tools and Technologies
 
-##  Key Findings
-- **Histogram Gradient Boosting Regressor achieved the best performance**
-- Most perovskite compounds behave as semiconductors or insulators
-- Conductive perovskite compounds are rare
-- Predicted the possible applications of these perovskites
-- Prediction of colour when sunlight affects these compounds
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Environment | Jupyter Notebook |
+| Data Processing | Pandas, NumPy |
+| Machine Learning | Scikit-learn, LazyPredict |
+| Model Interpretation | SHAP |
+| Visualization | Matplotlib, Seaborn |
 
-##  Technologies Used
-- Python  
-- Pandas  
-- NumPy  
-- Scikit-learn  
-- LazyPredict  
-- SHAP  
-- Matplotlib  
-- Seaborn  
-- Jupyter Notebook  
+## Repository Contents
 
-## Project Structure
- perovskite-material-property-prediction
-- perovskite_analysis.ipynb
--  requirements.txt
--   README.md
--   assets/
--   Dataset/
+```text
+double-oxide-perovskite-bandgap-prediction/
+│
+├── README.md
+└── perovskite-material-property-prediction.ipynb
+```
 
-## Installation
+## Getting Started
+
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/bv1910/perovskite-material-property-prediction.git
-cd perovskite-material-property-prediction
-pip install -r requirements.txt
+git clone https://github.com/RajarajeswariSaravanakumaran/double-oxide-perovskite-bandgap-prediction.git
+```
+
+### 2. Install dependencies
+
+```bash
+pip install pandas numpy scikit-learn lazypredict shap matplotlib seaborn jupyter
+```
+
+### 3. Launch the notebook
+
+```bash
 jupyter notebook
 ```
 
----
+Open `perovskite-material-property-prediction.ipynb` to explore the implementation.
 
+## Project Focus
 
-## Note 
-- Result images can be found inside the assets folder.
-- Download the zip file to access the code 
+The central focus is to investigate how machine learning can be used to estimate bandgap properties from material-related features, offering a data-driven approach to studying double oxide perovskites.
+
+## Acknowledgement
+
+This project is based on and developed with reference to the work available at:
+
+[Perovskite Material Property Prediction](https://github.com/bv1910/perovskite-material-property-prediction)
+
